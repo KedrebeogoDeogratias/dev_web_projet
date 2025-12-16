@@ -1,0 +1,79 @@
+{
+    "site": {
+        "titre": "Mes Recettes de Cuisine",
+        "description": "Partagez et decouvrez de delicieuses recettes"
+    },
+    "navigation": {
+        "accueil": "Accueil",
+        "recettes": "Toutes les recettes",
+        "ajouter_recette": "Ajouter une recette",
+        "mes_favoris": "Mes favoris",
+        "connexion": "Connexion",
+        "inscription": "Inscription",
+        "deconnexion": "Deconnexion",
+        "bienvenue": "Bienvenue"
+    },
+    "formulaire": {
+        "pseudo": "Pseudo",
+        "email": "Adresse email",
+        "mot_de_passe": "Mot de passe",
+        "confirmer_mot_de_passe": "Confirmer le mot de passe",
+        "se_connecter": "Se connecter",
+        "sinscrire": "S'inscrire",
+        "titre_recette": "Titre de la recette",
+        "description": "Description",
+        "ingredients": "Ingredients (un par ligne)",
+        "etapes": "Etapes de preparation",
+        "image": "Image de la recette",
+        "enregistrer": "Enregistrer",
+        "rechercher": "Rechercher",
+        "mot_cle": "Mot cle..."
+    },
+    "recette": {
+        "par": "Par",
+        "le": "le",
+        "ingredients": "Ingredients",
+        "preparation": "Preparation",
+        "noter": "Noter cette recette",
+        "votre_note": "Votre note",
+        "note_moyenne": "Note moyenne",
+        "aucune_note": "Pas encore de note",
+        "ajouter_favoris": "Ajouter aux favoris",
+        "retirer_favoris": "Retirer des favoris",
+        "voir_recette": "Voir la recette",
+        "aucune_recette": "Aucune recette pour le moment"
+    },
+    "messages": {
+        "connexion_reussie": "Connexion reussie !",
+        "deconnexion_reussie": "Deconnexion reussie !",
+        "inscription_reussie": "Inscription reussie ! Vous pouvez maintenant vous connecter.",
+        "erreur_connexion": "Pseudo ou mot de passe incorrect.",
+        "erreur_inscription": "Erreur lors de l'inscription.",
+        "pseudo_existe": "Ce pseudo est deja utilise.",
+        "email_existe": "Cet email est deja utilise.",
+        "mots_de_passe_differents": "Les mots de passe ne correspondent pas.",
+        "champs_obligatoires": "Veuillez remplir tous les champs obligatoires.",
+        "recette_ajoutee": "Recette ajoutee avec succes !",
+        "note_enregistree": "Votre note a ete enregistree.",
+        "favori_ajoute": "Recette ajoutee a vos favoris.",
+        "favori_supprime": "Recette retiree de vos favoris.",
+        "connexion_requise": "Vous devez etre connecte pour effectuer cette action.",
+        "erreur_generale": "Une erreur est survenue."
+    },
+    "accueil": {
+        "titre_bienvenue": "Bienvenue sur Mes Recettes",
+        "sous_titre": "Decouvrez, partagez et savourez",
+        "dernieres_recettes": "Dernieres recettes ajoutees",
+        "voir_toutes": "Voir toutes les recettes"
+    },
+    "favoris": {
+        "titre": "Mes recettes favorites",
+        "aucun_favori": "Vous n'avez pas encore de recette favorite.",
+        "decouvrir": "Decouvrir des recettes"
+    },
+    "recherche": {
+        "titre": "Resultats de recherche",
+        "aucun_resultat": "Aucune recette ne correspond a votre recherche.",
+        "resultats_pour": "Resultats pour"
+    }
+}
