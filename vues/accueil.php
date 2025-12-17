@@ -8,7 +8,7 @@
 <?php require 'vues/entete.php'; ?>
 
 <!-- Section hero -->
-<div class="bg-orange-500 text-white rounded-lg p-8 mb-8 text-center">
+<div class="bg-blue-500 text-white rounded-lg p-8 mb-8 text-center">
     <h1 class="text-4xl font-bold mb-4"><?php echo $textes['accueil']['titre_bienvenue']; ?></h1>
     <p class="text-xl"><?php echo $textes['accueil']['sous_titre']; ?></p>
 </div>
@@ -17,7 +17,7 @@
 <section>
     <div class="flex justify-between items-center mb-6">
         <h2 class="text-2xl font-bold text-gray-800"><?php echo $textes['accueil']['dernieres_recettes']; ?></h2>
-        <a href="index.php?page=recettes" class="text-orange-500 hover:text-orange-600">
+        <a href="index.php?page=recettes" class="text-blue-500 hover:text-blue-600">
             <?php echo $textes['accueil']['voir_toutes']; ?> →
         </a>
     </div>
@@ -82,7 +82,7 @@
                         <!-- Bouton voir -->
                         <a 
                             href="index.php?page=recette&id=<?php echo $recette['id']; ?>" 
-                            class="block text-center bg-orange-500 text-white py-2 rounded hover:bg-orange-600 transition-colors"
+                            class="block text-center bg-blue-500 text-white py-2 rounded hover:bg-blue-600 transition-colors"
                         >
                             <?php echo $textes['recette']['voir_recette']; ?>
                         </a>

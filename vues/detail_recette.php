@@ -118,7 +118,7 @@
                 <select 
                     name="note" 
                     id="note" 
-                    class="border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-orange-500"
+                    class="border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-blue-500"
                 >
                     <?php for ($i = 1; $i <= 5; $i++): ?>
                         <option value="<?php echo $i; ?>" <?php echo ($noteUtilisateur == $i) ? 'selected' : ''; ?>>
@@ -129,7 +129,7 @@
                 
                 <button 
                     type="submit" 
-                    class="bg-orange-500 text-white px-6 py-2 rounded hover:bg-orange-600 transition-colors"
+                    class="bg-blue-500 text-white px-6 py-2 rounded hover:bg-blue-600 transition-colors"
                 >
                     <?php echo $textes['formulaire']['enregistrer']; ?>
                 </button>
@@ -144,7 +144,7 @@
     <?php else: ?>
         <div class="bg-gray-100 rounded-lg p-6 mb-6 text-center">
             <p class="text-gray-600">
-                <a href="index.php?page=connexion" class="text-orange-500 hover:text-orange-600">
+                <a href="index.php?page=connexion" class="text-blue-500 hover:text-blue-600">
                     Connectez-vous
                 </a> 
                 pour noter cette recette et l'ajouter a vos favoris.

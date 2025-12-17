@@ -21,13 +21,13 @@
 <body class="bg-gray-100 min-h-screen">
     
     <!-- Barre de navigation -->
-    <nav class="bg-orange-500 text-white shadow-lg">
+    <nav class="bg-blue-500 text-white shadow-lg">
         <div class="container mx-auto px-4">
             <div class="flex justify-between items-center py-4">
                 
                 <!-- Logo / Nom du site -->
                 <a href="index.php" class="text-xl md:text-2xl font-bold">
-                    🍳 <span class="hidden sm:inline"><?php echo $textes['site']['titre']; ?></span>
+                     <span class="hidden sm:inline"><?php echo $textes['site']['titre']; ?></span>
                     <span class="sm:hidden">Recettes</span>
                 </a>
                 
@@ -44,33 +44,33 @@
                 
                 <!-- Menu de navigation (desktop) -->
                 <div class="hidden md:flex items-center space-x-6">
-                    <a href="index.php?page=accueil" class="hover:text-orange-200">
+                    <a href="index.php?page=accueil" class="hover:text-blue-200">
                         <?php echo $textes['navigation']['accueil']; ?>
                     </a>
-                    <a href="index.php?page=recettes" class="hover:text-orange-200">
+                    <a href="index.php?page=recettes" class="hover:text-blue-200">
                         <?php echo $textes['navigation']['recettes']; ?>
                     </a>
                     
                     <?php if (isset($_SESSION['utilisateur_id'])): ?>
                         <!-- Menu pour utilisateur connecte -->
-                        <a href="index.php?page=ajouter_recette" class="hover:text-orange-200">
+                        <a href="index.php?page=ajouter_recette" class="hover:text-blue-200">
                             <?php echo $textes['navigation']['ajouter_recette']; ?>
                         </a>
-                        <a href="index.php?page=favoris" class="hover:text-orange-200">
+                        <a href="index.php?page=favoris" class="hover:text-blue-200">
                             <?php echo $textes['navigation']['mes_favoris']; ?>
                         </a>
-                        <span class="text-orange-200">
+                        <span class="text-blue-200">
                             <?php echo $textes['navigation']['bienvenue']; ?>, <?php echo htmlspecialchars($_SESSION['utilisateur_pseudo']); ?>
                         </span>
-                        <a href="index.php?page=deconnexion" class="bg-orange-600 px-4 py-2 rounded hover:bg-orange-700">
+                        <a href="index.php?page=deconnexion" class="bg-blue-600 px-4 py-2 rounded hover:bg-blue-700">
                             <?php echo $textes['navigation']['deconnexion']; ?>
                         </a>
                     <?php else: ?>
                         <!-- Menu pour visiteur -->
-                        <a href="index.php?page=connexion" class="hover:text-orange-200">
+                        <a href="index.php?page=connexion" class="hover:text-blue-200">
                             <?php echo $textes['navigation']['connexion']; ?>
                         </a>
-                        <a href="index.php?page=inscription" class="bg-orange-600 px-4 py-2 rounded hover:bg-orange-700">
+                        <a href="index.php?page=inscription" class="bg-blue-600 px-4 py-2 rounded hover:bg-blue-700">
                             <?php echo $textes['navigation']['inscription']; ?>
                         </a>
                     <?php endif; ?>
@@ -80,33 +80,33 @@
             <!-- Menu mobile (cache par defaut) -->
             <div id="menu-mobile" class="md:hidden">
                 <div class="flex flex-col space-y-3 pb-4">
-                    <a href="index.php?page=accueil" class="hover:text-orange-200 py-2 border-b border-orange-400">
+                    <a href="index.php?page=accueil" class="hover:text-blue-200 py-2 border-b border-blue-400">
                         <?php echo $textes['navigation']['accueil']; ?>
                     </a>
-                    <a href="index.php?page=recettes" class="hover:text-orange-200 py-2 border-b border-orange-400">
+                    <a href="index.php?page=recettes" class="hover:text-blue-200 py-2 border-b border-blue-400">
                         <?php echo $textes['navigation']['recettes']; ?>
                     </a>
                     
                     <?php if (isset($_SESSION['utilisateur_id'])): ?>
                         <!-- Menu mobile pour utilisateur connecte -->
-                        <a href="index.php?page=ajouter_recette" class="hover:text-orange-200 py-2 border-b border-orange-400">
+                        <a href="index.php?page=ajouter_recette" class="hover:text-blue-200 py-2 border-b border-blue-400">
                             <?php echo $textes['navigation']['ajouter_recette']; ?>
                         </a>
-                        <a href="index.php?page=favoris" class="hover:text-orange-200 py-2 border-b border-orange-400">
+                        <a href="index.php?page=favoris" class="hover:text-blue-200 py-2 border-b border-blue-400">
                             <?php echo $textes['navigation']['mes_favoris']; ?>
                         </a>
-                        <span class="text-orange-200 py-2">
+                        <span class="text-blue-200 py-2">
                             <?php echo $textes['navigation']['bienvenue']; ?>, <?php echo htmlspecialchars($_SESSION['utilisateur_pseudo']); ?>
                         </span>
-                        <a href="index.php?page=deconnexion" class="bg-orange-600 px-4 py-2 rounded hover:bg-orange-700 text-center">
+                        <a href="index.php?page=deconnexion" class="bg-blue-600 px-4 py-2 rounded hover:bg-blue-700 text-center">
                             <?php echo $textes['navigation']['deconnexion']; ?>
                         </a>
                     <?php else: ?>
                         <!-- Menu mobile pour visiteur -->
-                        <a href="index.php?page=connexion" class="hover:text-orange-200 py-2 border-b border-orange-400">
+                        <a href="index.php?page=connexion" class="hover:text-blue-200 py-2 border-b border-blue-400">
                             <?php echo $textes['navigation']['connexion']; ?>
                         </a>
-                        <a href="index.php?page=inscription" class="bg-orange-600 px-4 py-2 rounded hover:bg-orange-700 text-center">
+                        <a href="index.php?page=inscription" class="bg-blue-600 px-4 py-2 rounded hover:bg-blue-700 text-center">
                             <?php echo $textes['navigation']['inscription']; ?>
                         </a>
                     <?php endif; ?>
@@ -123,7 +123,7 @@
                         placeholder="<?php echo $textes['formulaire']['mot_cle']; ?>"
                         class="flex-grow px-4 py-2 rounded-l text-gray-800 focus:outline-none text-sm md:text-base"
                     >
-                    <button type="submit" class="bg-orange-600 px-4 md:px-6 py-2 rounded-r hover:bg-orange-700 text-sm md:text-base">
+                    <button type="submit" class="bg-blue-600 px-4 md:px-6 py-2 rounded-r hover:bg-blue-700 text-sm md:text-base">
                         <?php echo $textes['formulaire']['rechercher']; ?>
                     </button>
                 </form>

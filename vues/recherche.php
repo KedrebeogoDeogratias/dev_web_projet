@@ -24,7 +24,7 @@ $motCle = isset($_GET['mot_cle']) ? htmlspecialchars($_GET['mot_cle']) : '';
         <p class="text-gray-600 mb-4"><?php echo $textes['recherche']['aucun_resultat']; ?></p>
         <a 
             href="index.php?page=recettes" 
-            class="inline-block bg-orange-500 text-white px-6 py-2 rounded hover:bg-orange-600 transition-colors"
+            class="inline-block bg-blue-500 text-white px-6 py-2 rounded hover:bg-blue-600 transition-colors"
         >
             <?php echo $textes['accueil']['voir_toutes']; ?>
         </a>
@@ -90,7 +90,7 @@ $motCle = isset($_GET['mot_cle']) ? htmlspecialchars($_GET['mot_cle']) : '';
                     <!-- Bouton voir -->
                     <a 
                         href="index.php?page=recette&id=<?php echo $recette['id']; ?>" 
-                        class="block text-center bg-orange-500 text-white py-2 rounded hover:bg-orange-600 transition-colors"
+                        class="block text-center bg-blue-500 text-white py-2 rounded hover:bg-blue-600 transition-colors"
                     >
                         <?php echo $textes['recette']['voir_recette']; ?>
                     </a>

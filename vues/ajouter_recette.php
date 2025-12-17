@@ -24,7 +24,7 @@
                     id="titre" 
                     name="titre" 
                     required
-                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-orange-500"
+                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500"
                     placeholder="Ex: Tarte aux pommes maison"
                 >
             </div>
@@ -38,7 +38,7 @@
                     id="description" 
                     name="description" 
                     rows="3"
-                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-orange-500"
+                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500"
                     placeholder="Une courte description de votre recette..."
                 ></textarea>
             </div>
@@ -53,7 +53,7 @@
                     name="ingredients" 
                     rows="6"
                     required
-                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-orange-500"
+                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500"
                     placeholder="- 200g de farine&#10;- 3 oeufs&#10;- 100g de sucre&#10;- 1 pincee de sel"
                 ></textarea>
                 <p class="text-gray-500 text-sm mt-1">Ecrivez un ingredient par ligne</p>
@@ -69,7 +69,7 @@
                     name="etapes" 
                     rows="8"
                     required
-                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-orange-500"
+                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500"
                     placeholder="1. Prechauffer le four a 180°C&#10;2. Melanger la farine et le sucre&#10;3. Ajouter les oeufs&#10;4. ..."
                 ></textarea>
                 <p class="text-gray-500 text-sm mt-1">Decrivez chaque etape de la preparation</p>
@@ -85,7 +85,7 @@
                     id="image" 
                     name="image" 
                     accept="image/*"
-                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-orange-500"
+                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500"
                 >
                 <p class="text-gray-500 text-sm mt-1">Formats acceptes : JPG, PNG, GIF, WEBP</p>
             </div>
@@ -93,7 +93,7 @@
             <!-- Bouton d'envoi -->
             <button 
                 type="submit" 
-                class="w-full bg-orange-500 text-white py-3 rounded font-medium hover:bg-orange-600 transition-colors"
+                class="w-full bg-blue-500 text-white py-3 rounded font-medium hover:bg-blue-600 transition-colors"
             >
                 <?php echo $textes['formulaire']['enregistrer']; ?>
             </button>

@@ -24,7 +24,7 @@
                     id="pseudo" 
                     name="pseudo" 
                     required
-                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-orange-500"
+                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500"
                 >
             </div>
             
@@ -38,7 +38,7 @@
                     id="email" 
                     name="email" 
                     required
-                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-orange-500"
+                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500"
                 >
             </div>
             
@@ -52,7 +52,7 @@
                     id="mot_de_passe" 
                     name="mot_de_passe" 
                     required
-                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-orange-500"
+                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500"
                 >
             </div>
             
@@ -66,14 +66,14 @@
                     id="confirmer_mot_de_passe" 
                     name="confirmer_mot_de_passe" 
                     required
-                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-orange-500"
+                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500"
                 >
             </div>
             
             <!-- Bouton d'inscription -->
             <button 
                 type="submit" 
-                class="w-full bg-orange-500 text-white py-3 rounded font-medium hover:bg-orange-600 transition-colors"
+                class="w-full bg-blue-500 text-white py-3 rounded font-medium hover:bg-blue-600 transition-colors"
             >
                 <?php echo $textes['formulaire']['sinscrire']; ?>
             </button>
@@ -82,7 +82,7 @@
         <!-- Lien vers connexion -->
         <p class="text-center text-gray-600 mt-6">
             Deja un compte ? 
-            <a href="index.php?page=connexion" class="text-orange-500 hover:text-orange-600">
+            <a href="index.php?page=connexion" class="text-blue-500 hover:text-blue-600">
                 <?php echo $textes['navigation']['connexion']; ?>
             </a>
         </p>

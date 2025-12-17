@@ -69,7 +69,7 @@
                     <!-- Bouton voir -->
                     <a 
                         href="index.php?page=recette&id=<?php echo $recette['id']; ?>" 
-                        class="block text-center bg-orange-500 text-white py-2 rounded hover:bg-orange-600 transition-colors"
+                        class="block text-center bg-blue-500 text-white py-2 rounded hover:bg-blue-600 transition-colors"
                     >
                         <?php echo $textes['recette']['voir_recette']; ?>
                     </a>
