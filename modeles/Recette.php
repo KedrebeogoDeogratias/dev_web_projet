@@ -5,27 +5,16 @@
  */
 
 class Recette {
-    
+
     // Connexion a la base de donnees
     private $pdo;
+
     
-    /**
-     * Constructeur - recoit la connexion PDO
-     */
     public function __construct($pdo) {
         $this->pdo = $pdo;
     }
     
-    /**
-     * Creer une nouvelle recette
-     * @param int $idUtilisateur L'ID de l'auteur
-     * @param string $titre Le titre de la recette
-     * @param string $description La description
-     * @param string $ingredients Les ingredients
-     * @param string $etapes Les etapes de preparation
-     * @param string|null $image Le nom du fichier image
-     * @return bool True si l'insertion a reussi
-     */
+    
     public function creer($idUtilisateur, $titre, $description, $ingredients, $etapes, $image = null) {
         $sql = "INSERT INTO recettes (id_utilisateur, titre, description, ingredients, etapes, image) 
                 VALUES (:id_utilisateur, :titre, :description, :ingredients, :etapes, :image)";
@@ -42,10 +31,7 @@ class Recette {
         ]);
     }
     
-    /**
-     * Recuperer toutes les recettes
-     * @return array Liste de toutes les recettes
-     */
+    
     public function recupererTout() {
         $sql = "SELECT recettes.*, utilisateurs.pseudo 
                 FROM recettes 
@@ -56,11 +42,7 @@ class Recette {
         return $requete->fetchAll();
     }
     
-    /**
-     * Recuperer les dernieres recettes (pour l'accueil)
-     * @param int $limite Nombre de recettes a recuperer
-     * @return array Liste des dernieres recettes
-     */
+   
     public function recupererDernieres($limite = 6) {
         $sql = "SELECT recettes.*, utilisateurs.pseudo 
                 FROM recettes 

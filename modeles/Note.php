@@ -76,12 +76,7 @@ class Note {
         return null;
     }
     
-    /**
-     * Recuperer la note d'un utilisateur pour une recette
-     * @param int $idRecette L'ID de la recette
-     * @param int $idUtilisateur L'ID de l'utilisateur
-     * @return int|null La note ou null
-     */
+   
     public function recupererNoteUtilisateur($idRecette, $idUtilisateur) {
         $sql = "SELECT note FROM notes 
                 WHERE id_recette = :id_recette AND id_utilisateur = :id_utilisateur";
@@ -97,11 +92,7 @@ class Note {
         return $resultat ? $resultat['note'] : null;
     }
     
-    /**
-     * Recuperer toutes les notes d'une recette
-     * @param int $idRecette L'ID de la recette
-     * @return array Liste des notes
-     */
+    
     public function recupererParRecette($idRecette) {
         $sql = "SELECT notes.*, utilisateurs.pseudo 
                 FROM notes 
