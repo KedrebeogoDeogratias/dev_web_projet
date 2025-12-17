@@ -6,7 +6,7 @@
 
 <?php require 'vues/entete.php'; ?>
 
-<h1 class="text-3xl font-bold text-gray-800 mb-6">❤️ <?php echo $textes['favoris']['titre']; ?></h1>
+<h1 class="text-3xl font-bold text-gray-800 mb-6"> <?php echo $textes['favoris']['titre']; ?></h1>
 
 <?php if (empty($recettes)): ?>
     <div class="bg-white rounded-lg shadow-md p-8 text-center">

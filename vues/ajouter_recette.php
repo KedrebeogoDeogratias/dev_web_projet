@@ -9,7 +9,7 @@
 <div class="max-w-2xl mx-auto">
     <div class="bg-white rounded-lg shadow-md p-8">
         <h1 class="text-2xl font-bold text-gray-800 mb-6 text-center">
-            🍳 <?php echo $textes['navigation']['ajouter_recette']; ?>
+             <?php echo $textes['navigation']['ajouter_recette']; ?>
         </h1>
         
         <form action="index.php?page=traiter_ajout_recette" method="POST" enctype="multipart/form-data">
